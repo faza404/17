@@ -1,0 +1,147 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Roboto, sans-serif;
+}
+
+nav {
+    background: #F3D7B7;
+
+}
+
+.header {
+    width: 1738px;
+    height: auto;
+    padding: 40px;
+    display: flex;
+    margin: 0 auto;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    gap: 50px;
+}
+
+li {
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 50px;
+
+    a {
+        text-decoration: none;
+        color: #333333;
+    }
+}
+
+.hero {
+    background: #F3D7B7;
+}
+
+.hero-content {
+    width: 1738px;
+    padding: 40px;
+    display: flex;
+    margin: 0 auto;
+}
+
+
+
+.container {
+    width: 100%;
+    display: flex;
+
+    .col-6 {
+        width: 50%;
+
+        position: relative;
+
+        .title {
+            font-size: 64px;
+            font-weight: 700;
+            line-height: 100%;
+        }
+
+        p {
+
+            margin-top: 40px;
+            font-size: 16px;
+            line-height: 24px;
+            font-weight: 400;
+        }
+
+        .btn {
+            background: #0A775F;
+            border-radius: 100px;
+            font-weight: 500;
+            font-size: 16px;
+            border: none;
+            outline:  none;
+            color: white;
+            margin-top: 30px;
+            padding: 16px 24px;
+        }
+        .little{
+            width: 200px;
+            height: 200px;
+            display: flex;
+            z-index: 999;
+            position:absolute;
+            top: -80px;
+            left: -80px;
+            animation: spin 3s linear infinite;
+        }
+        .hero{
+            width: 100%;
+            position: relative;
+        }
+    }
+}
+
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+.card{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.right{
+    width: 300px;
+}
+.right h1{
+    margin-bottom: 15px ;
+}
+.title1{
+    text-align: center;
+    margin: 20px 0;
+}
+.card img{
+    width: 451.25px;
+    height: 375px;
+}
+.footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:#F3D7B7;
+    height: 160px;
+    padding: 50px;
+}
+.icon{
+    display: flex;
+     gap: 40px;
+}
+.logo{
+    background-color: #F3D7B7;
+}
